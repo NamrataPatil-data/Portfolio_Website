@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Namrata Patil - Full-Stack Web Developer specializing in Java, Spring Boot, and React. Computer Science student passionate about building modern web applications.">
+    <meta name="keywords"
+        content="Namrata Patil, Full-Stack Developer, Java Developer, Spring Boot, React, Web Developer, Portfolio">
+    <meta name="author" content="Namrata Patil">
+    <title>Namrata Patil - Full-Stack Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 3D ANIMATED BACKGROUND -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- SECTION 1: HERO -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Left Side: Profile and Info -->
+                <div class="hero-left">
+                    <div class="profile-image-wrapper">
+                        <div class="profile-glow"></div>
+                        <img src="images/profile.jpg" alt="Namrata Patil" class="profile-image" id="profileImg">
+                    </div>
+                    <h1 class="hero-title">Hello, I'm <span class="highlight">Namrata Patil</span></h1>
+                    <p class="hero-subtitle">Full-Stack Web Developer | Java | Spring Boot | React</p>
+                    <p class="hero-description">
+                        Passionate about building modern web applications with clean code. Building fast, intuitive, and
+                        user-centric solutions.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-briefcase"></i> View My Work
+                        </a>
+                        <a href="assets/Namrata_Patil_Resume.jpg" target="_blank" class="btn btn-secondary">
+                            <i class="fas fa-file-download"></i> View Resume
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/NamrataPatil-data" target="_blank" class="social-icon"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/namrata-patil-2017762aa" target="_blank"
+                            class="social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:namrata869323@gmail.com" class="social-icon" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side: Animated Robot -->
+                <div class="hero-right">
+                    <div id="robot-container"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT ME -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="glass-card about-card">
+                <p class="about-text">
+                    Hello! I'm <strong>Namrata Patil</strong>.
+                </p>
+                <p class="about-text">
+                    I'm a passionate Full-Stack Developer and a Computer Science Engineering student graduating in 2026.
+                    My journey in tech started with curiosity about how software shapes our daily lives, and it has
+                    grown
+                    into a strong passion for building meaningful and scalable web applications.
+                </p>
+                <p class="about-text">
+                    I specialize in Java, Spring Boot, MySQL, React, and I enjoy creating clean and user-friendly
+                    digital
+                    experiences using efficient code and modern UI design.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="stat-number">4+</h3>
+                    <p class="stat-label">Projects</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="stat-number">3+</h3>
+                    <p class="stat-label">Certifications</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="stat-number">2026</h3>
+                    <p class="stat-label">Graduating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: HIGHLIGHTS / ROLES -->
+    <section id="highlights" class="highlights-section">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <div class="highlights-grid">
+                <div class="highlight-card glass-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="highlight-title">Full-Stack Developer</h3>
+                    <p class="highlight-description">
+                        Building end-to-end web applications with Java, Spring Boot, and React.
+                    </p>
+                </div>
+                <div class="highlight-card glass-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="highlight-title">Problem Solver</h3>
+                    <p class="highlight-description">
+                        Enjoy solving real-world problems through efficient and scalable solutions.
+                    </p>
+                </div>
+                <div class="highlight-card glass-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="highlight-title">Tech Enthusiast</h3>
+                    <p class="highlight-description">
+                        Always learning new technologies, best practices, and modern development tools.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: TECHNICAL SKILLS -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+
+            <div class="skills-container glass-card">
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">CSS3</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Java</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JDBC / Hibernate</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="category-title">Database & Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">MySQL</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">VS Code</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills & Languages -->
+            <div class="additional-skills">
+                <div class="glass-card soft-skills-card">
+                    <h3 class="category-title"><i class="fas fa-users"></i> Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Time Management</span>
+                    </div>
+                </div>
+                <div class="glass-card languages-card">
+                    <h3 class="category-title"><i class="fas fa-language"></i> Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">English</span>
+                        <span class="skill-tag">Hindi</span>
+                        <span class="skill-tag">Kannada</span>
+                        <span class="skill-tag">Marathi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: PROJECTS -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="images/javafoods_project.png" alt="JavaFoods Project">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">FoodDeliveryApplication</h3>
+                        <p class="project-description">
+                            A full-stack food delivery web app where users browse restaurants, view menus, and place
+                            orders with cart functionality and user authentication.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">JDBC</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">JSP</span>
+                            <span class="tag">Servlets</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://github.com/NamrataPatil-data" target="_blank"
+                                class="btn btn-small btn-primary">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="#" class="btn btn-small btn-secondary">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="images/isl_project.jpg" alt="ISL Translator Project">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Real-time ISL to Audio/Text Converter</h3>
+                        <p class="project-description">
+                            Built a real-time ISL gesture recognition system using Python, OpenCV, and Deep Learning
+                            (CNN) achieving 95% accuracy, translating gestures into text and audio.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">OpenCV</span>
+                            <span class="tag">Deep Learning</span>
+                            <span class="tag">CNN</span>
+                            <span class="tag">ML</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://github.com/NamrataPatil-data" target="_blank"
+                                class="btn btn-small btn-primary">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="#" class="btn btn-small btn-secondary">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="images/weather_project.png" alt="Weather App Project">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Weather Forecasting with AI Assistant</h3>
+                        <p class="project-description">
+                            Developed a real-time weather forecasting platform using Python, Django, and OpenWeatherMap
+                            API for location-based live data.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">API</span>
+                            <span class="tag">OpenWeatherMap</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://github.com/NamrataPatil-data" target="_blank"
+                                class="btn btn-small btn-primary">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="#" class="btn btn-small btn-secondary">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="images/netflix_project.png" alt="Netflix Clone Project">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Netflix Clone</h3>
+                        <p class="project-description">
+                            Designed a responsive front-end Netflix clone using HTML and CSS, replicating the original
+                            platform's UI with modern design principles.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">Responsive Design</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://github.com/NamrataPatil-data" target="_blank"
+                                class="btn btn-small btn-primary">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="#" class="btn btn-small btn-secondary">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="projects-footer">
+                <i class="fas fa-rocket"></i> More projects coming soon...
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 6: EDUCATION -->
+    <section id="education" class="education-section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">My learning journey</p>
+
+            <div class="education-timeline">
+                <!-- Education 1 -->
+                <div class="education-card glass-card">
+                    <div class="education-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-degree">B.E. in Computer Science and Business Systems</h3>
+                        <p class="education-institution">SG Balekundri Institute of Technology, Belagavi</p>
+                        <p class="education-details">
+                            <span class="education-year"><i class="fas fa-calendar"></i> Dec 2022 – May 2026</span>
+                            <span class="education-grade"><i class="fas fa-award"></i> GPA: 8.44</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education 2 -->
+                <div class="education-card glass-card">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-degree">Pre-University College (PUC)</h3>
+                        <p class="education-institution">SJPN Trust's PU College, Belagavi</p>
+                        <p class="education-details">
+                            <span class="education-year"><i class="fas fa-calendar"></i> Jan 2021 – Apr 2022</span>
+                            <span class="education-grade"><i class="fas fa-award"></i> Percentage: 71.16%</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: EXPERIENCE & CERTIFICATIONS -->
+    <section id="certifications" class="certifications-section">
+        <div class="container">
+            <!-- Experience -->
+            <div class="experience-block">
+                <h2 class="section-title">Experience</h2>
+                <div class="experience-card glass-card">
+                    <div class="experience-header">
+                        <div>
+                            <h3 class="experience-title">Java FullStack Developer Trainee</h3>
+                            <p class="experience-company"><i class="fas fa-building"></i> Tap Academy, Bengaluru</p>
+                        </div>
+                        <span class="experience-duration">Present</span>
+                    </div>
+                    <p class="experience-description">
+                        Currently undergoing 5-month full-stack web development training focusing on Java, Spring, HTML,
+                        CSS, JavaScript, and React. Working on academic and mini full-stack projects.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <h2 class="section-title" style="margin-top: 3rem;">Certifications & Activities</h2>
+
+            <div class="certifications-grid">
+                <div class="certification-card glass-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="cert-title">Design and Analysis of Algorithm Course</h3>
+                        <p class="cert-issuer">Udemy</p>
+                        <span class="cert-year">May 2024</span>
+                    </div>
+                </div>
+
+                <div class="certification-card glass-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="cert-title">Smart India Hackathon</h3>
+                        <p class="cert-issuer">SGBIT Belagavi - Participant</p>
+                        <span class="cert-year">October 2024</span>
+                    </div>
+                </div>
+
+                <div class="certification-card glass-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h3 class="cert-title">National Level 24 Hrs. TCE-Hackfinity</h3>
+                        <p class="cert-issuer">Participant</p>
+                        <span class="cert-year">May 2025</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: CONTACT -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's build something amazing together!</p>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper glass-card">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-card glass-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <a href="mailto:namrata869323@gmail.com">namrata869323@gmail.com</a>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <a href="tel:+918660869323">+91 8660869323</a>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <i class="fab fa-linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/namrata-patil-2017762aa" target="_blank">Connect with
+                            me</a>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/NamrataPatil-data" target="_blank">View my code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Namrata Patil. Built with passion 💙</p>
+        </div>
+    </footer>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+        <a href="#home" class="nav-item active" data-section="home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="#about" class="nav-item" data-section="about">
+            <i class="fas fa-user"></i>
+            <span>About</span>
+        </a>
+        <a href="#skills" class="nav-item" data-section="skills">
+            <i class="fas fa-code"></i>
+            <span>Skills</span>
+        </a>
+        <a href="#projects" class="nav-item" data-section="projects">
+            <i class="fas fa-briefcase"></i>
+            <span>Projects</span>
+        </a>
+        <a href="#education" class="nav-item" data-section="education">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Education</span>
+        </a>
+        <a href="#contact" class="nav-item" data-section="contact">
+            <i class="fas fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
